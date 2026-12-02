@@ -4,7 +4,7 @@
 
 this was made for fun if you need to learn about the basic logic or start coding python, you can refer to this.
 
-## Requirementse
+## Requirements
 
 **python 3.14**
 
